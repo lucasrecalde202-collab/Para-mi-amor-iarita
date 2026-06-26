@@ -18,13 +18,11 @@ function iniciarSesion() {
                 <p>
                     Tu primera pagina!!!
                     <br><br>
-                    
+
 
                     Esto era lo que borre sucia
                     <br><br>
 
-                    
-                    <br><br>
 
                     Te amo muchooo. ❤️
                 </p>
