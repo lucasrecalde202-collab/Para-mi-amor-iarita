@@ -16,21 +16,17 @@ function iniciarSesion() {
                 <h1>❤️ Hola mi amor ❤️</h1>
 
                 <p>
-                    Si estás leyendo esto...
+                    Tu primera pagina!!!
+                    <br><br>
+                    
+
+                    Esto era lo que borre sucia
                     <br><br>
 
-                    Significa que encontraste la llave para entrar.
+                    
                     <br><br>
 
-                    Quería hacerte esta pequeña sorpresa porque sos una persona muy importante para mí.
-                    <br><br>
-
-                    Gracias por estar conmigo,
-                    por hacerme reír,
-                    por acompañarme siempre.
-                    <br><br>
-
-                    Te amo muchísimo. ❤️
+                    Te amo muchooo. ❤️
                 </p>
             </div>
         `;
